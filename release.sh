@@ -115,7 +115,7 @@ fi
 
 echo "Release prepared. Push the commit and tag with: git push --follow-tags"
 if [[ $VERSION == *-* ]]; then
-  echo "Prerelease: do not create a GitHub release with the current Publish workflow; it does not select a prerelease npm dist-tag."
+  echo "Then publish locally with: npm publish --tag next"
 else
-  echo "Then create a GitHub release for $TAG to trigger npm publishing."
+  echo "Then publish locally with: npm publish --tag latest"
 fi
