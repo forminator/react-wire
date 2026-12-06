@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 <!-- new release -->
 
+## [Unreleased]
+
+### ⚠ BREAKING CHANGES
+
+- Remove the CommonJS build and `require` entry point. Use ESM imports instead.
+
+### Features
+
+- Support React 19 alongside React 18.
+
 ## [0.7.0](https://github.com/forminator/react-wire/compare/0.6.0...0.7.0) (2024-06-16)
 
 ### ⚠ BREAKING CHANGES
